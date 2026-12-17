@@ -1,5 +1,4 @@
 # my-learning-lens
-- [Free-Certifications](https://github.com/cloudcommunity/Free-Certifications)
 - [Trendshift - explore opensource repo](https://trendshift.io/)
 - [Star History](https://www.star-history.com/)
 
